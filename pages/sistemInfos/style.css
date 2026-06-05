@@ -1,0 +1,32 @@
+@font-face {
+    font-family: 'pixel'; /* 1. Nome que você vai usar */
+    src: url('../../fonts/VCR_OSD_MONO_1.001.ttf') format('woff2'); /* 2. Caminho e formato do arquivo */
+    font-weight: normal; /* Opcional: defina o peso da fonte */
+    font-style: normal;  /* Opcional: defina o estilo da fonte */
+}
+
+*{
+    padding: 5px;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: pixel;
+    font-size: 20px;
+}
+body{
+    width: auto;
+    height: auto;
+}
+
+.conteiner{
+    display: grid;
+    grid-template-columns: 100%;
+    grid-template-rows: 100px;
+}
+.infos{
+    display: grid;
+    grid-template-columns: repeat(2, minmax(350px,200px));
+    margin-top: 30px;
+}
+.subitem{
+    margin-left: 30px;
+}

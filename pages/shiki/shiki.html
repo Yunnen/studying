@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <link rel="stylesheet" type="text/css" href="shiki.css">
+    <title>Document</title>
+</head>
+<body>
+    <div class="conteiner">
+
+        <div class="card">
+
+            <div class="btns">
+                <div class="bgcolor">g</div>
+                <div class="title">Ações</div>
+                <button class="click" onclick="showHideInfos(0, this)">A</button>
+                <button onclick="showHideInfos(1, this)">C</button>
+                <button onclick="showHideInfos(2, this)">TR</button>
+            </div>
+
+            <div class="item infos" style="display: grid;">
+                <div class="imagem">
+                <img src="imgs/lobinho.png">
+                <div class="grau">III</div>
+                <div class="price">6</div>
+                <div class="speed">9m</div>
+                </div>
+                <div class="item status">
+                    <div class="name">Lobinho</div>
+                    <div class="health"> 
+                        <div class="hp">HP:</div> <div class="hpvalue">20</div>
+                        <div class="def">DEF:</div> <div class="defvalue">30</div>
+                    </div>
+            
+                    <div class="atri">
+                        <div class="bignum">STR 20</div> <div class="bignum">DEX 20</div> <div class="bignum">CON 20</div>
+                        <div class="smallnum">5</div> <div class="smallnum">5</div> <div class="smallnum">5</div>
+
+                        <div class="bignum">INT 20</div> <div class="bignum">SAB 20</div> <div class="bignum">PER 20</div>
+                        <div class="smallnum">5</div> <div class="smallnum">5</div> <div class="smallnum">5</div>
+                    </div>
+                </div>
+            </div>
+    
+            <div class="actions sheet" id="actions" style="display: gird;">
+
+                <div class="ataques">
+                    <fieldset>
+                        <legend class="left">PERFUR</legend>
+                        <p>Moide :3 - Complexa</p>
+                        <p>Ataque Corpo-a-Corpo: +15, Alcance 1,5m, um alvo</p>
+                        <p>Acerto: 2d12+10 Perfurante</p>
+                    </fieldset>
+                </div>
+
+                <div class="ataques">
+                    <fieldset>
+                        <legend class="left">PERFUR</legend>
+                        <p>Moide :3 - Complexa</p>
+                        <p>Ataque Corpo-a-Corpo: +15, Alcance 1,5m, um alvo</p>
+                        <p>Acerto: 2d12+10 Perfurante</p>
+                    </fieldset>
+                </div>
+
+            </div>
+
+            <div class="actions caract sheet" id="caracts" style="display: none;">
+
+                <div class="ataques">
+                    <fieldset>
+                        <legend class="left right">Velocidade</legend>
+                       
+                        <p>Lobinho recebe +2 de RD geral por grau de invocação</p>
+                    </fieldset>
+                </div>
+
+                <div class="ataques">
+                    <fieldset>
+                        <legend class="left right">Shadow Of The Colosus</legend>
+                        
+                        <p>Lobinho recebe +2 em jogadas de dano por grau de invocação, enquanto atingir inimigos de categoria grande ou maior</p>
+                    </fieldset>
+                </div>
+            </div>
+            <dvi class="trpericias sheet" id="trspericias" style="display: none;">
+                
+                <div class="tr">    
+                    <div class="pericia">
+                        <div class="name">TR Geral</div>   <div class="mod">+10</div>
+                    </div> 
+                    <div class="pericia">
+                        <div class="name">Reflexos</div>   <div class="mod">+15</div>
+                    </div>
+                    <div class="pericia">
+                        <div class="name">Pericias Geral</div>   <div class="mod">+4</div>
+                    </div>
+                    <div></div>
+                    <div class="pericia">
+                        <div class="name">Atletismo</div>   <div class="mod">+10</div>
+                    </div>
+                </div>
+
+            </dvi>
+        </div>
+
+         <div class="card">
+
+            <div class="btns">
+                <div class="bgcolor">g</div>
+                <div class="title">Ações</div>
+                <button class="click" onclick="showHideInfos(0, this)">A</button>
+                <button onclick="showHideInfos(1, this)">C</button>
+                <button onclick="showHideInfos(2, this)">TR</button>
+            </div>
+
+            <div class="item infos" style="display: grid;">
+                <div class="imagem">
+                <img src="imgs/lobinho.png">
+                <div class="grau">III</div>
+                <div class="price">6</div>
+                <div class="speed">9m</div>
+                </div>
+                <div class="item status">
+                    <div class="name">Lobinho</div>
+                    <div class="health"> 
+                        <div class="hp">HP:</div> <div class="hpvalue">20</div>
+                        <div class="def">DEF:</div> <div class="defvalue">30</div>
+                    </div>
+            
+                    <div class="atri">
+                        <div class="bignum">STR 20</div> <div class="bignum">DEX 20</div> <div class="bignum">CON 20</div>
+                        <div class="smallnum">5</div> <div class="smallnum">5</div> <div class="smallnum">5</div>
+
+                        <div class="bignum">INT 20</div> <div class="bignum">SAB 20</div> <div class="bignum">PER 20</div>
+                        <div class="smallnum">5</div> <div class="smallnum">5</div> <div class="smallnum">5</div>
+                    </div>
+                </div>
+            </div>
+    
+            <div class="actions sheet" id="actions" style="display: gird;">
+
+                <div class="ataques">
+                    <fieldset>
+                        <legend class="left">PERFUR</legend>
+                        <p>Moide :3 - Complexa</p>
+                        <p>Ataque Corpo-a-Corpo: +15, Alcance 1,5m, um alvo</p>
+                        <p>Acerto: 2d12+10 Perfurante</p>
+                    </fieldset>
+                </div>
+
+                <div class="ataques">
+                    <fieldset>
+                        <legend class="left">PERFUR</legend>
+                        <p>Moide :3 - Complexa</p>
+                        <p>Ataque Corpo-a-Corpo: +15, Alcance 1,5m, um alvo</p>
+                        <p>Acerto: 2d12+10 Perfurante</p>
+                    </fieldset>
+                </div>
+
+            </div>
+
+            <div class="actions caract sheet" id="caracts" style="display: none;">
+
+                <div class="ataques">
+                    <fieldset>
+                        <legend class="left right">Velocidade</legend>
+                       
+                        <p>Lobinho recebe +2 de RD geral por grau de invocação</p>
+                    </fieldset>
+                </div>
+
+                <div class="ataques">
+                    <fieldset>
+                        <legend class="left right">Shadow Of The Colosus</legend>
+                        
+                        <p>Lobinho recebe +2 em jogadas de dano por grau de invocação, enquanto atingir inimigos de categoria grande ou maior</p>
+                    </fieldset>
+                </div>
+            </div>
+            <dvi class="trpericias sheet" id="trspericias" style="display: none;">
+                
+                <div class="tr">    
+                    <div class="pericia">
+                        <div class="name">TR Geral</div>   <div class="mod">+10</div>
+                    </div> 
+                    <div class="pericia">
+                        <div class="name">Reflexos</div>   <div class="mod">+15</div>
+                    </div>
+                    <div class="pericia">
+                        <div class="name">Pericias Geral</div>   <div class="mod">+4</div>
+                    </div>
+                    <div></div>
+                    <div class="pericia">
+                        <div class="name">Atletismo</div>   <div class="mod">+10</div>
+                    </div>
+                </div>
+
+            </dvi>
+        </div>
+
+        
+       
+    </div>
+    <script src="scriptShiki.js"></script>
+</body>
+</html>

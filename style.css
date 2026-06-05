@@ -1,0 +1,265 @@
+@font-face {
+  font-family: 'pixel'; /* 1. Nome que você vai usar */
+  src: url('fonts/VCR_OSD_MONO_1.001.ttf') format('woff2'); /* 2. Caminho e formato do arquivo */
+  font-weight: normal; /* Opcional: defina o peso da fonte */
+  font-style: normal;  /* Opcional: defina o estilo da fonte */
+}
+
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: pixel;
+    font-size: 20px;
+}
+
+body{
+    background-color: #1e1e2e;
+    background-image: url(img/keywoman.jpg);
+    background-size: 100%;
+    background-repeat: no-repeat;
+    display: block;
+    overflow: hidden;
+}
+
+.conteiner{
+    background-color: white;
+    gap: 8px;
+    width: 500px;
+    height: auto;
+    display: grid;
+    border-style: solid;
+    border-color: white;
+    display: none;
+    grid-template-columns: repeat(auto-fill, minmax(450px, 2fr));
+    grid-auto-rows: auto;
+
+    direction: rtl; /* inverte a direção visual */
+
+    position: absolute;
+    bottom: 30px;
+    left: 0;
+}
+.conteiner > * {
+    direction: ltr; /* corrige o conteúdo interno */
+}
+
+.item{
+    background-color: rgb(255, 255, 255);
+    border-bottom: solid gray 1px;
+}
+
+.item img{
+    width: 40px;
+    border-radius: 5%;
+}
+
+.second{
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+}
+
+.name{
+    background-color: blue;
+    text-align: center;
+    align-items: center;
+    color: white;
+    grid-template-columns: 100px 1fr;
+    display: flex;
+}
+.name img{
+    width: 60px;
+    height: 60px;
+    margin: 5px;
+}
+
+.bottom{
+    position: absolute;
+    bottom: 0;
+    height: 35px;
+    width: 100%;
+    display: grid;
+    color: white;
+    font-size: 20px;
+    text-align: center;
+    grid-template-columns: 120px auto 90px;
+
+    background: linear-gradient(
+        to bottom,
+        #4C85C5 0%,
+        #3A6EA5 40%,
+        #2A4F85 100%
+    );
+
+    /* Bordas estilo XP */
+    border-top: 2px solid #5fa0dd;     /* luz superior */
+    border-left: 2px solid #1f3f6b;    /* sombra esquerda */
+    border-right: 2px solid #1f3f6b;   /* sombra direita */
+    border-bottom: 2px solid #10294d;  /* sombra forte inferior */
+
+    /* Sombra externa (drop shadow leve XP) */
+    box-shadow:
+        0 1px 1px rgba(0, 0, 0, 0.25),   /* sombra suave */
+        inset 0 1px 0 rgba(255, 255, 255, 0.3); /* brilho interno XP */
+}
+
+.start{
+    background-color: #00a954;
+    border-bottom-right-radius: 30px;
+    border-top-right-radius: 30px;
+    display: grid;
+    align-items: center;
+    grid-template-columns: 1fr 1fr;
+    padding-right: 10px;
+    font-size: 20px;
+    width: 100%;
+    margin-right: 10px;
+    color: white;
+    border: none;
+}
+.start img{
+    width: 20px;
+}
+.start:hover{
+    cursor: pointer;
+}
+
+.apps1{
+    color: black;
+    font-size: 5px;
+    display: grid;
+    grid-template-columns: auto auto;
+    text-align: left;
+}
+.apps1 img{
+    width: 30px;
+    float: left;
+    margin-right: 10px;
+}
+
+.right{
+    border-left: lightgray solid 1px;
+    padding: 5px;
+}
+.left{
+    padding: 5px;
+}
+
+.right div:hover, .left div:hover{
+    cursor: pointer;
+    color: white;
+    background-color: blue;
+}
+
+.right button, .left button{
+    border: none;
+    width: 100%;
+    text-align: left;
+    background-color: white;
+}
+
+.right button:hover, .left button:hover{
+    cursor: pointer;
+    color: white;
+    background-color: blue;
+}
+
+.space{
+    border-bottom: lightgray solid 1px;
+}
+
+.logoff{
+    background-color: blue;
+    height: 40px;
+    align-items: end;
+}
+.logoff button{
+    float: right;
+    margin: 5px;
+    color: white;
+    padding: 5px;
+    font-size: 20px;
+    background-color: blue;
+    border: none;
+    text-align: center;
+    align-items: center;
+    align-content: center;
+}
+.logoff button:hover{
+   background-color: rgb(2, 2, 197);
+   cursor: pointer;
+}
+.logoff button img{
+    width: 20px;
+    margin-right: 5px;
+    margin-top: 2px;
+}
+
+
+.work{
+    display: grid;
+    grid-template-columns: repeat(20, minmax(0px,100px));
+    gap: 8px;
+    overflow: hidden;
+}
+.app{
+    background-color: #56a5a5;
+    color: white;
+    border: none;
+    border-radius: 2px;
+    overflow: hidden;
+    padding-left: 5px;
+    padding-right: 5px;
+    font-size: 11px;
+}
+.app:hover{
+    cursor: pointer;
+}
+
+/* CSS das Janelas */
+.janela {
+    width: auto;
+    height: auto;
+    background: #ffffff;
+    border: 2px solid black;
+    position: absolute;
+    top: 150px;
+    left: 150px;
+    display: flex;
+    flex-direction: column;
+    user-select: none;
+    border: blue solid 2px;
+    border-radius: 5px;
+}
+.barra {
+    height: 30px;
+    background: blue;
+    color: white;
+    padding: 5px 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between; /* espaço entre título e botão */
+    cursor: grab;
+    font-weight: bold;
+}
+.botao-fechar {
+    cursor: pointer;
+    padding: 2px 8px;
+    background: #ff3b3b;
+    border-radius: 4px;
+    margin-left: 10px;
+    font-weight: bold;
+    user-select: none;
+    text-align: center;
+    align-items: center;
+}
+.botao-fechar:hover {
+    background: #cc0000;
+}
+.conteudo-frame {
+    width: 100%;
+    height: 100%;
+    border: none;
+    background: transparent;
+}
